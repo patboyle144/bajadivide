@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<img class="hero" src="{{ '/assets/images/bajadivide.jpg' | relative_url }}" alt="A dirt road through cirio trees in Baja California">
+<div class="body">
+{{ content }}
+</div>
+{% if site.posts.size > 0 %}
+<section class="updates">
+  <h2>Updates</h2>
+  <ul>
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}"><span class="meta">{{ post.date | date: '%B %-d, %Y' }}</span><span class="name">{{ post.title | escape }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

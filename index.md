@@ -40,6 +40,3 @@ Why don't you upload these routes to other apps like RidewithGPS, OnX and Komoot
 
 How do you know what to update?  It's been a few years since I rode the route (2 different trips), but by reading the FB posts and some communication with Salvador at FASS bikes we make relevant or important changes.
 
----
-
-More from Pat: [home page and travel blog](https://patboyle144.github.io/).
